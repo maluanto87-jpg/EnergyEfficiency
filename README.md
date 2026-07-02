@@ -2,7 +2,7 @@
 
 A web app that predicts a building's heating load from its architectural characteristics, using a Linear Regression model trained on the UCI Energy Efficiency dataset. Built with **Streamlit** and **scikit-learn**.
 
-🔗 **Live demo:** _add your Streamlit Cloud link here after deploying_
+🔗 **Live demo:** https://energyefficiency-garqwsi2knddxgzh99yrju.streamlit.app/
 
 ---
 
