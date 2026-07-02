@@ -19,7 +19,6 @@ energy-efficiency/
 ├── app.py                    # Streamlit web app (trains model at startup)
 ├── EnergyEfficiency.xlsx     # Training dataset (UCI Energy Efficiency)
 ├── requirements.txt          # Python dependencies
-├── runtime.txt               # Pinned Python version for deployment
 └── README.md
 ```
 
